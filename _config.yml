@@ -1,0 +1,8 @@
+# GitHub Pages configuration
+title: Your Name - Personal Website
+description: Personal academic website
+
+# Build settings
+include:
+  - index.html
+  - images
