@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title }} · {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
+<meta name="description" content="{{ page.description | default: site.description }}">
+<link rel="shortcut icon" href="{{ '/images/favicon.ico' | relative_url }}">
+<link rel="apple-touch-icon" href="{{ '/images/favicon.ico' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+<div class="wip-banner">🚧 This site is a work in progress — some details are still placeholders.</div>
+<div class="topbar" id="topbar">
+  <a class="topbar-name" href="{{ '/' | relative_url }}">Denis Liu</a>
+  <nav class="topbar-nav">
+    <a href="{{ '/' | relative_url }}#about">About</a>
+    <a href="{{ '/' | relative_url }}#research">Research</a>
+    <a href="{{ '/' | relative_url }}#experience">Experience</a>
+    <a href="{{ '/other/' | relative_url }}">Other&nbsp;→</a>
+  </nav>
+</div>
+
+<main class="page">
+{{ content }}
+</main>
+
+<footer class="site-footer">
+  {% if page.url == '/other/' or page.url == '/other.html' %}
+  <a href="{{ '/' | relative_url }}">← Back to the homepage</a>
+  {% else %}
+  <a href="{{ '/other/' | relative_url }}">More about me — quizbowl, music, and other things I build →</a>
+  {% endif %}
+</footer>
+
+<script>
+  (function () {
+    var bar = document.getElementById('topbar');
+    if (!bar) return;
+    var onScroll = function () {
+      bar.classList.toggle('is-condensed', window.scrollY > 160);
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  })();
+</script>
+</body>
+</html>

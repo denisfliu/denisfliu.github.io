@@ -1,8 +1,12 @@
 # GitHub Pages configuration
-title: Your Name - Personal Website
-description: Personal academic website
+title: Denis Liu
+description: Denis Liu — M.S. Computer Science (AI Track), Stanford University
+url: "https://denisfliu.github.io"
 
 # Build settings
-include:
-  - index.html
-  - images
+markdown: kramdown
+permalink: pretty
+
+exclude:
+  - .lavish
+  - README.md

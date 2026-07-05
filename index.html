@@ -1,252 +1,114 @@
-<!doctype html>
-<html lang="en">
+---
+layout: default
+title: Denis Liu
+description: M.S. Computer Science (AI Track), Stanford University. Robotics, AI safety, and applied ML research.
+---
 
-<head>
-    <!-- Required meta tags -->
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
-    <link rel="shortcut icon" href="images/favicon.ico">
-    <link rel="apple-touch-icon" href="images/favicon.ico">
-    <title>Your Name</title>
-    <style type="text/css">
-    .center {
-        text-align: center;
-    }
-
-    .lead {
-        font-size: 0.9rem;
-        text-align: left;
-    }
-
-    .subtitle {
-        font-size: 1.5rem;
-        text-align: left;
-        font-family: 'Libre Baskerville', Georgia, serif;
-    }
-
-    .title {
-        font-size: 1.8rem;
-        text-align: left;
-        font-family: 'Libre Baskerville', Georgia, serif;
-        font-weight: 450;
-    }
-
-    .ttitle {
-        font-size: 1.2rem;
-        text-align: left;
-        font-family: 'Libre Baskerville', Georgia, serif;
-    }
-
-    .links {
-        text-align: left;
-        font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-    }
-
-    .yyyymm {
-        float: left;
-        width: 80px;
-        text-align: center;
-    }
-
-    /* Enhanced profile image styling */
-    .profile-img-enhanced {
-        width: 180px;
-        height: 180px;
-        object-fit: cover;
-        border-radius: 50%;
-        border: 4px solid white;
-        box-shadow: 0 10px 30px rgba(0,0,0,0.15);
-        margin: 10px 30px 10px 10px;
-        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-    }
-
-    @media (max-width: 768px) {
-        .profile-img-enhanced {
-            width: 150px;
-            height: 150px;
-        }
-    }
-
-    /* Custom color scheme */
-    body {
-        background: linear-gradient(180deg, #fafafa 0%, #f0f4f8 100%);
-        min-height: 100vh;
-    }
-
-    a {
-        color: #5a67d8;
-        transition: color 0.2s ease;
-    }
-
-    a:hover {
-        color: #434190;
-        text-decoration: none;
-    }
-
-    hr {
-        border-top: 1px solid #e2e8f0;
-        margin: 2rem 0;
-    }
-
-    .hero-section {
-        background: linear-gradient(135deg, #ffffff 0%, #f7fafc 100%);
-        padding: 3rem 2rem;
-        margin: -10px -15px 2rem -15px;
-        border-radius: 16px;
-        box-shadow: 0 4px 20px rgba(0,0,0,0.05);
-    }
-
-    .social-link {
-        color: #718096;
-        font-size: 1rem;
-        text-decoration: none;
-        margin-right: 1.5rem;
-        transition: all 0.3s ease;
-        padding: 0.3rem 0;
-        border-bottom: 2px solid transparent;
-    }
-
-    .social-link:hover {
-        color: #5a67d8;
-        border-bottom-color: #5a67d8;
-    }
-
-    .publication-card {
-        padding: 1rem;
-        border-radius: 8px;
-        transition: background 0.2s ease;
-    }
-
-    .publication-card:hover {
-        background: #f7fafc;
-    }
-    </style>
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-</head>
-
-<body>
-    <div class="container" style="margin-top:10px;">
-        <div class="row">
-            <div class="col-md-2"></div>
-            <div class="col-md-8">
-                <!-- Intro - Hero Section -->
-                <section class="hero-section">
-                    <div class="row align-items-center">
-                        <div class="col-lg-3 col-md-4 text-center mb-4 mb-md-0">
-                            <img src="images/profile.svg" alt="Your Name" class="profile-img-enhanced">
-                        </div>
-                        <div class="col-lg-9 col-md-8">
-                            <h1 style="font-size: 2rem; font-weight: 700; color: #1a202c; margin-bottom: 0.5rem; font-family: 'Libre Baskerville', Georgia, serif;">Your Name</h1>
-                            <p style="font-size: 1.15rem; color: #2d3748; font-weight: 500; margin-bottom: 1rem; font-family: 'DM Sans', sans-serif;">Ph.D. Student • Your University</p>
-                            <p style="font-size: 1rem; color: #718096; margin-bottom: 1.5rem; font-family: 'DM Sans', sans-serif;">
-                                your.email [at] university [dot] edu
-                            </p>
-                            <div style="font-family: 'DM Sans', sans-serif;">
-                                <a href='https://scholar.google.com/' class="social-link">Google Scholar</a>
-                                <a href='https://github.com/' class="social-link">GitHub</a>
-                                <a href='https://linkedin.com/' class="social-link">LinkedIn</a>
-                                <a href='resume.pdf' class="social-link">CV</a>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- About Me -->
-                <hr>
-                <div>
-                    <h3 class="subtitle">About</h3>
-                    <p class="lead" style="font-family: 'DM Sans', sans-serif; line-height: 1.8;">
-                        I am a Ph.D. student at <a href="#">Your University</a>, advised by <a href="#">Professor Name</a>. 
-                        My research focuses on [Your Research Area]. I am particularly interested in:
-                    </p>
-                    <ul class="lead" style="margin-bottom:7px; font-family: 'DM Sans', sans-serif; line-height: 1.8;">
-                        <li><b>Research Interest 1:</b> Brief description of your first research interest and what problems you're trying to solve.</li>
-                        <li><b>Research Interest 2:</b> Brief description of your second research interest and its applications.</li>
-                        <li><b>Research Interest 3:</b> Brief description of your third research interest and why it matters.</li>
-                    </ul>
-                    <p class="lead" style="font-family: 'DM Sans', sans-serif; line-height: 1.8;">
-                        Previously, I worked at [Previous Company/Lab] where I [brief description of previous work]. 
-                        I received my Bachelor's degree from [Your Undergraduate University] in [Year].
-                    </p>
-                </div>
-
-                <!-- News -->
-                <hr>
-                <div>
-                    <h3 class="subtitle">News</h3>
-                    <div>
-                        <h5 style="font-family: 'Libre Baskerville', Georgia, serif;"> <b>2025</b> </h5>
-                        <ul class="lead" style="margin-bottom:7px; font-family: 'DM Sans', sans-serif;">
-                            <li><span class="yyyymm">[2025.12]:</span> Placeholder news item - your latest update goes here!</li>
-                            <li><span class="yyyymm">[2025.10]:</span> Paper "Your Paper Title" accepted to [Conference Name] 2025!</li>
-                            <li><span class="yyyymm">[2025.08]:</span> Started Ph.D. program at [Your University].</li>
-                            <li><span class="yyyymm">[2025.05]:</span> Graduated from [Undergraduate University] with B.S. in [Major].</li>
-                        </ul>
-                    </div>
-                    <div>
-                        <h5 style="font-family: 'Libre Baskerville', Georgia, serif;"> <b>2024</b> </h5>
-                        <ul class="lead" style="margin-bottom:7px; font-family: 'DM Sans', sans-serif;">
-                            <li><span class="yyyymm">[2024.06]:</span> Summer internship at [Company Name].</li>
-                            <li><span class="yyyymm">[2024.03]:</span> Received [Award/Scholarship Name].</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <hr>
-                <div>
-                    <h3 class="subtitle">Experience</h3>
-                    <ul class="lead" style="margin-bottom:7px; font-family: 'DM Sans', sans-serif; line-height: 1.8;">
-                        <li><b>Research Intern</b> - Company Name (Summer 2024)</li>
-                        <li><b>Teaching Assistant</b> - Course Name, Your University (Fall 2024)</li>
-                        <li><b>Undergraduate Researcher</b> - Lab Name, Previous University (2023-2024)</li>
-                    </ul>
-                </div>
-
-                <hr>
-                <div>
-                    <h3 class="subtitle">Publications</h3>
-
-                    <div class="links" style="margin-bottom: 1rem;">
-                        <a href='https://scholar.google.com/'>Full List on Google Scholar</a>
-                    </div>
-
-                    <div class="publication-card">
-                        <p class="lead" style="font-family: 'DM Sans', sans-serif;">
-                            <span class="font-weight-bold">Your Paper Title: A Study of Something Interesting</span><br>
-                            <span class="font-weight-bold">Your Name</span>, Co-Author One, Co-Author Two<br>
-                            Conference Name 2025<br>
-                            <a href='#'>[Paper]</a>
-                            <a href="#">[Code]</a>
-                            <a href="#">[Project Page]</a>
-                        </p>
-                    </div>
-
-                    <div class="publication-card">
-                        <p class="lead" style="font-family: 'DM Sans', sans-serif;">
-                            <span class="font-weight-bold">Another Paper Title: Exploring New Methods</span><br>
-                            Co-Author One, <span class="font-weight-bold">Your Name</span>, Co-Author Two<br>
-                            Workshop @ Conference 2024<br>
-                            <a href='#'>[Paper]</a>
-                            <a href="#">[Code]</a>
-                        </p>
-                    </div>
-                </div>
-
-                <hr>
-                <div style="text-align: center; padding: 2rem 0; color: #a0aec0; font-family: 'DM Sans', sans-serif; font-size: 0.85rem;">
-                    <p>© 2025 Your Name. Template based on <a href="https://github.com/luomancs/luomancs.github.io" style="color: #a0aec0;">luomancs.github.io</a></p>
-                </div>
-            </div>
-        </div>
+<section id="top">
+  <div class="hero">
+    <div class="avatar" aria-hidden="true">DL</div>
+    <div>
+      <h1>Denis Liu</h1>
+      <p class="tagline">M.S. Computer Science (AI Track), Stanford University → Incoming Ph.D. student, UIUC</p>
+      <div class="links">
+        <a href="mailto:denisfl2@uiuc.edu">Email</a>
+        <a href="https://github.com/denisfliu" target="_blank" rel="noopener">GitHub</a>
+        <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
     </div>
-    <!-- Optional JavaScript -->
-    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
-    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
-</body>
+  </div>
+  <p class="placeholder-note">Placeholder avatar — swap <code>.avatar</code> in index.html/other.html for a real photo whenever you have one.
+    Also fill in the real LinkedIn URL above (left as <code>#</code> — I didn't have it).</p>
+</section>
 
-</html>
+<section id="about">
+  <h2>About</h2>
+  <p>
+    I'm an incoming Ph.D. student in Computer Science at the University of Illinois Urbana-Champaign. I recently
+    completed my M.S. in Computer Science (AI Track) at Stanford, where I worked on robot learning and AI safety.
+    My research, advised by <strong>Mac Schwager</strong> in Stanford's Multi-robot Systems Lab, transfers
+    vision-language-action models to aerial manipulation. I've also worked on AI agent cybersecurity benchmarks with <strong>Percy Liang</strong>,
+    <strong>Dan Boneh</strong>, and <strong>Daniel E. Ho</strong>, and on vision-language models as behavior critics
+    for robots with <strong>Subbarao Kambhampati</strong> at ASU's Yochan Lab.
+  </p>
+  <p>
+    Before Stanford, I graduated from Arizona State University with a B.S. in Computer Science and Mathematics,
+    and interned as a software engineer at TikTok and Workiva.
+  </p>
+</section>
+
+<section id="research">
+  <h2>Research</h2>
+
+  <div class="entry">
+    <div class="entry-title">Physics-Guided Transfer of VLA Models to Aerial Manipulation</div>
+    <div class="entry-meta">Advisor: Mac Schwager — Multi-robot Systems Lab, Stanford University · June 2025 – Present · <span class="tag">CoRL 2026 (under review)</span></div>
+    <p class="entry-desc">Cross-embodiment transfer of π0 vision-language-action models from stationary manipulators
+      to floating-base aerial platforms, using real-time action chunking, physics-based guidance, and 3D Gaussian
+      Splatting to generate corrective synthetic trajectories for low-data regimes.</p>
+  </div>
+
+  <div class="entry">
+    <div class="entry-title">BountyBench: Evaluating Autonomous Vulnerability-Fixing Agents</div>
+    <div class="entry-meta">Advisors: Percy Liang, Dan Boneh, Daniel E. Ho — Stanford AI Lab · Jan – Mar 2025 · <span class="tag">NeurIPS 2025</span></div>
+    <p class="entry-desc">A benchmark measuring the dollar-value impact of AI agents that identify, exploit, and patch
+      real-world vulnerabilities in production codebases. Accepted as a poster at the NeurIPS 2025 Datasets and
+      Benchmarks track.</p>
+  </div>
+
+  <div class="entry">
+    <div class="entry-title">Task Success is not Enough: Video-Language Models as Behavior Critics</div>
+    <div class="entry-meta">Advisor: Subbarao Kambhampati — ASU Yochan Lab · Winter 2023 · <span class="tag">CoLM 2024</span></div>
+    <p class="entry-desc">Investigated large vision-language models as scalable behavior critics for catching
+      undesirable robot behaviors beyond simple goal completion, through dataset creation and failure-mode analysis.</p>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="entry entry-logo">
+    <div class="logo-mark logo-mark--bare"><img src="{{ '/images/logos/Toyota_Research_Institute_Logo_Square.png' | relative_url }}" alt="Toyota Research Institute logo"></div>
+    <div>
+      <div class="entry-title">Research Intern — Toyota Research Institute</div>
+      <div class="entry-meta">Summer 2026 · Los Altos, CA</div>
+    </div>
+  </div>
+  <div class="entry entry-logo">
+    <div class="logo-mark logo-mark--bare"><img src="{{ '/images/logos/tiktok-icon-free-png.webp' | relative_url }}" alt="TikTok logo"></div>
+    <div>
+      <div class="entry-title">Software Engineer Intern — TikTok</div>
+      <div class="entry-meta">Summer 2023 · Bellevue, WA</div>
+    </div>
+  </div>
+  <div class="entry entry-logo">
+    <div class="logo-mark logo-mark--bare"><img src="{{ '/images/logos/workiva.png' | relative_url }}" alt="Workiva logo"></div>
+    <div>
+      <div class="entry-title">Software Engineer Intern — Workiva</div>
+      <div class="entry-meta">Summer 2022 · Scottsdale, AZ</div>
+    </div>
+  </div>
+</section>
+
+<section id="news">
+  <h2>News</h2>
+
+  <div class="news-year">2026</div>
+  <ul class="news-list">
+    <li><span class="news-date">2026.08</span><span>Starting the Ph.D. program in Computer Science at the University of Illinois Urbana-Champaign.</span></li>
+    <li><span class="news-date">2026.05</span><span>Started as a Research Intern at Toyota Research Institute.</span></li>
+    <li><span class="news-date">2026.03</span><span>Graduated from Stanford with an M.S. in Computer Science (AI Track).</span></li>
+  </ul>
+
+  <div class="news-year">2025</div>
+  <ul class="news-list">
+    <li><span class="news-date">2025.12</span><span>BountyBench accepted as a poster at NeurIPS 2025 (Datasets and Benchmarks track).</span></li>
+    <li><span class="news-date">2025.06</span><span>Began research on physics-guided transfer of VLA models to aerial manipulation, advised by Mac Schwager.</span></li>
+  </ul>
+
+  <div class="news-year">2024</div>
+  <ul class="news-list">
+    <li><span class="news-date">2024.10</span><span>Published "Task Success is not Enough" at CoLM 2024.</span></li>
+    <li><span class="news-date">2024.09</span><span>Started the M.S. in Computer Science (AI Track) at Stanford.</span></li>
+    <li><span class="news-date">2024.05</span><span>Graduated from Arizona State University with a B.S. in Computer Science and Mathematics.</span></li>
+  </ul>
+</section>
